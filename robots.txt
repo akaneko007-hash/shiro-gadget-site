@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akaneko007-hash.github.io/shiro-gadget-site/sitemap.xml
