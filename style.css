@@ -27,6 +27,15 @@ a:focus-visible{outline:3px solid #1a73e8;outline-offset:3px;border-radius:6px}
 .eyebrow{margin:0 0 10px;color:var(--brand);font-weight:800;letter-spacing:.08em;font-size:13px}
 .hero-img{display:block;width:100%;height:auto;border-radius:24px;margin:0 0 22px;box-shadow:var(--shadow)}
 .article-img{display:block;width:100%;height:auto;border-radius:20px;margin:6px 0 22px;box-shadow:var(--shadow)}
+.chat{background:#fff8fb;border:2px dashed #f3b8c6;border-radius:20px;padding:20px 22px;margin:24px 0}
+.chat strong.title{display:block;margin-bottom:12px}
+.chat-row{display:flex;gap:10px;margin:12px 0;align-items:flex-start}
+.chat-row .face{flex:0 0 auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+.chat-row .face.sora{background:linear-gradient(135deg,#f6a9bd,#e0492f)}
+.chat-row .face.guest{background:linear-gradient(135deg,#8fd0c2,#4d9e8c)}
+.chat-row .bubble{background:#fff;border:1px solid var(--line);border-radius:16px;border-top-left-radius:4px;padding:10px 14px;box-shadow:0 4px 12px rgba(190,90,60,.06)}
+.chat-row .bubble p{margin:0}
+.chat-row .name{display:block;font-size:12px;font-weight:800;color:var(--muted);margin-bottom:2px}
 h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 18px;letter-spacing:-.02em}
 h2{font-size:clamp(23px,3.4vw,31px);line-height:1.45;margin:42px 0 16px;padding-bottom:8px;border-bottom:3px dotted var(--accent)}
 h3{font-size:20px;line-height:1.5;margin:28px 0 10px}
